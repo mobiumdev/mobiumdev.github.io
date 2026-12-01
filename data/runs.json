@@ -5,7 +5,7 @@
   "command": "mobium devices",
   "verbatim": true,
   "exit": 0,
-  "output": "emulator-5554                          device     (android emulator, model: sdk_gphone64_arm64)"
+  "output": "emulator-5554                          device     (android emulator, model: sdk_gphone64_arm64, Android 15 (API 35), navigation: gestures)"
  },
  "app_launch[0]": {
   "tool": "app_launch",
@@ -22,7 +22,7 @@
   "command": "mobium map",
   "verbatim": true,
   "exit": 0,
-  "output": "@e1 settings_homepage_container (list)\n@e2 Profile picture, double tap to open Google Account (button)\n@e3 Search settings (button)\n@e4 main_content_scrollable_container (list)\n@e5 Network & internet Mobile, Wi‑Fi, hotspot (button)\n@e6 Connected devices Bluetooth, pairing (button)\n@e7 Apps Assistant, recent apps, default apps (button)\n@e8 Notifications Notification history, conversations (button)\n@e9 Battery 100% (button)\n@e10 Storage 51% used - 7.85 GB free (button)\n@e11 Sound & vibration Volume, haptics, Do Not Disturb (button)",
+  "output": "@e1 settings_homepage_container (list)\n@e2 Profile picture, double tap to open Google Account (button)\n@e3 Search settings (button)\n@e4 main_content_scrollable_container (list)\n@e5 Network & internet Mobile, Wi‑Fi, hotspot (button)\n@e6 Connected devices Bluetooth, pairing (button)\n@e7 Apps Assistant, recent apps, default apps (button)\n@e8 Notifications Notification history, conversations (button)\n@e9 Battery 100% (button)\n@e10 Storage 54% used - 7.42 GB free (button)\n@e11 Sound & vibration Volume, haptics, Do Not Disturb (button)",
   "after": "/img/shots/app_map-0-after.jpg"
  },
  "app_text[0]": {
@@ -31,7 +31,7 @@
   "command": "mobium text",
   "verbatim": true,
   "exit": 0,
-  "output": "Profile picture, double tap to open Google Account\nSettings\nSearch settings\nNetwork & internet\nMobile, Wi‑Fi, hotspot\nConnected devices\nBluetooth, pairing\nApps\nAssistant, recent apps, default apps\nNotifications\nNotification history, conversations\nBattery\n100%\nStorage\n51% used - 7.85 GB free\nSound & vibration\nVolume, haptics, Do Not Disturb",
+  "output": "Profile picture, double tap to open Google Account\nSettings\nSearch settings\nNetwork & internet\nMobile, Wi‑Fi, hotspot\nConnected devices\nBluetooth, pairing\nApps\nAssistant, recent apps, default apps\nNotifications\nNotification history, conversations\nBattery\n100%\nStorage\n54% used - 7.42 GB free\nSound & vibration\nVolume, haptics, Do Not Disturb",
   "after": "/img/shots/app_text-0-after.jpg"
  },
  "app_find[0]": {
@@ -40,7 +40,7 @@
   "command": "mobium find role=button",
   "verbatim": true,
   "exit": 0,
-  "output": "@e2 Profile picture, double tap to open Google Account (button)\n@e3 Search settings (button)\n(no ref)  [53,599][200,736]\n@e5 Network & internet Mobile, Wi‑Fi, hotspot (button)\n@e6 Connected devices Bluetooth, pairing (button)\n@e7 Apps Assistant, recent apps, default apps (button)\n@e8 Notifications Notification history, conversations (button)\n@e9 Battery 100% (button)\n@e10 Storage 51% used - 7.85 GB free (button)\n@e11 Sound & vibration Volume, haptics, Do Not Disturb (button)",
+  "output": "@e2 Profile picture, double tap to open Google Account (button)\n@e3 Search settings (button)\n(no ref) ImageButton [53,599][200,736]\n@e5 Network & internet Mobile, Wi‑Fi, hotspot (button)\n@e6 Connected devices Bluetooth, pairing (button)\n@e7 Apps Assistant, recent apps, default apps (button)\n@e8 Notifications Notification history, conversations (button)\n@e9 Battery 100% (button)\n@e10 Storage 54% used - 7.42 GB free (button)\n@e11 Sound & vibration Volume, haptics, Do Not Disturb (button)",
   "after": "/img/shots/app_find-0-after.jpg"
  },
  "app_current[0]": {
@@ -86,7 +86,7 @@
   "command": "mobium swipe up",
   "verbatim": true,
   "exit": 0,
-  "output": "swiped up: (540,1584) to (540,679)",
+  "output": "swiped up: (540,1680) to (540,720)",
   "after": "/img/shots/app_swipe-0-after.jpg"
  },
  "app_batch[0]": {
@@ -95,7 +95,7 @@
   "command": "mobium batch steps.json",
   "verbatim": true,
   "exit": 0,
-  "output": "1. app_tap: tapped text=Network & internet at (407, 867)\n2. app_wait_for: text=Internet is visible after 1.222s — @e3 Internet AndroidWifi (button)",
+  "output": "1. app_tap: tapped text=Network & internet at (407, 867)\n2. app_wait_for: text=Internet is visible after 746ms — @e3 Internet AndroidWifi (button)",
   "after": "/img/shots/app_batch-0-after.jpg"
  },
  "app_press[1]": {
@@ -114,7 +114,7 @@
   "command": "mobium press back",
   "verbatim": true,
   "exit": 0,
-  "output": "pressed back",
+  "output": "pressed back — com.android.settings is still in the foreground; app_map shows which screen",
   "after": "/img/shots/app_press-0-after.jpg"
  },
  "app_terminate[0]": {
@@ -168,7 +168,7 @@
   "command": "mobium accessibility",
   "verbatim": true,
   "exit": 0,
-  "output": "reduce_motion                off\nbold_text                    off\nincrease_contrast            off\ninvert_colors                off\ngrayscale                    off\ntext_scale                   1.0"
+  "output": "reduce_motion                on\nbold_text                    off\nincrease_contrast            off\ninvert_colors                off\ngrayscale                    off\ntext_scale                   1.0\nscreen_reader                off"
  },
  "app_accessibility[1]": {
   "tool": "app_accessibility",
@@ -202,7 +202,7 @@
   "command": "mobium wait testid=termsCheck --for checked --timeout 5s",
   "verbatim": true,
   "exit": 0,
-  "output": "testid=termsCheck is checked after 29ms — @e3 Accept terms (checkbox, checked)"
+  "output": "testid=termsCheck is checked after 15ms — @e3 Accept terms (checkbox, checked)"
  },
  "app_fill:fill testid=username mobium": {
   "tool": "app_fill",
@@ -264,7 +264,7 @@
   "command": "mobium screenshot -o screen.png",
   "verbatim": true,
   "exit": 0,
-  "output": "saved …/screen.png (153875 bytes)",
+  "output": "saved …/screen.png (151960 bytes)",
   "after": "/img/shots/app_screenshot-0-after.jpg"
  },
  "app_clipboard[0]": {
@@ -317,7 +317,7 @@
   "command": "mobium time",
   "verbatim": true,
   "exit": 0,
-  "output": "2026-09-29T01:27:21.511-07:00 America/Los_Angeles"
+  "output": "2026-11-30T20:40:10.164-08:00 America/Los_Angeles"
  },
  "app_battery[0]": {
   "tool": "app_battery",
@@ -428,7 +428,7 @@
   "command": "mobium record stop -o flow.mp4",
   "verbatim": true,
   "exit": 0,
-  "output": "saved …/flow.mp4: 54 frames, 1.605s of video, recorded over 1.705s"
+  "output": "saved …/flow.mp4: 56 frames, 1.543s of video, recorded over 1.609s"
  },
  "app_list_apps[0]": {
   "tool": "app_list_apps",
@@ -436,7 +436,7 @@
   "command": "mobium apps",
   "verbatim": true,
   "exit": 0,
-  "output": "com.nextcloud.client  (340010190)\ncom.google.android.calculator  (85022643)\nio.appium.uiautomator2.server.test  (0)\norg.wikipedia  (50606)\ncom.stoutner.privacybrowser.standard  (81)\nio.appium.uiautomator2.server  (278)\ndev.mobium.mobiumapp  (1)\norg.fdroid.fdroid  (1023052)\ncom.beemdevelopment.aegis  (82)"
+  "output": "dev.mobium.match  (1)\norg.fdroid.fdroid  (1023052)\ncom.nextcloud.client  (340010190)\ncom.google.android.calculator  (85022643)\nio.appium.uiautomator2.server.test  (0)\nio.appium.android.apis  (44)\nio.appium.settings  (221)\ndev.mobium.mobium_flutter  (1)\norg.wikipedia  (50606)\ncom.junkfood.seal  (11312)\ndev.mobium.shop  (1)\ncom.stoutner.privacybrowser.standard  (81)\nio.appium.uiautomator2.server  (278)\ndev.mobium.mobiumapp  (1)\ncom.beemdevelopment.aegis  (82)"
  },
  "app_contexts[0]": {
   "tool": "app_contexts",
@@ -537,7 +537,7 @@
   "command": "mobium wait testid=loginError --for text --text 'Incorrect username or password.'",
   "verbatim": false,
   "exit": 0,
-  "output": "testid=loginError contains \"Incorrect username or password.\" after 1.425s — @e1 ScrollView (list)",
+  "output": "testid=loginError contains \"Incorrect username or password.\" after 1.327s — (no ref) Incorrect username or password. [42,1546][1038,1597]",
   "after": "/img/shots/app_wait_for-wait-testid-loginerror-for-text-text-inc-after.jpg"
  },
  "app_eval:eval document.title": {
@@ -602,7 +602,7 @@
   "command": "mobium storage restore state.json",
   "verbatim": true,
   "exit": 0,
-  "output": "restored 1 cookie(s) and https://mobiumapp.test's storage\n{\n  \"cookies\": [\n    {\n      \"name\": \"visited\",\n      \"value\": \"yes\",\n      \"domain\": \"mobiumapp.test\",\n      \"path\": \"/\",\n      \"expires\": 1790759538.232578,\n      \"secure\": true\n    }\n  ],\n  \"origins\": [\n    {\n      \"origin\": \"https://mobiumapp.test\",\n      \"localStorage\": [\n        {\n          \"name\": \"visits\",\n          \"value\": \"2\"\n        }\n      ],\n      \"sessionStorage\": [\n        {\n          \"name\": \"lastVisit\",\n          \"value\": \"visit 2\"\n        }\n      ]\n    }\n  ]\n}",
+  "output": "restored 1 cookie(s) and https://mobiumapp.test's storage\n{\n  \"cookies\": [\n    {\n      \"name\": \"visited\",\n      \"value\": \"yes\",\n      \"domain\": \"mobiumapp.test\",\n      \"path\": \"/\",\n      \"expires\": 1796186566.76619,\n      \"secure\": true\n    }\n  ],\n  \"origins\": [\n    {\n      \"origin\": \"https://mobiumapp.test\",\n      \"localStorage\": [\n        {\n          \"name\": \"visits\",\n          \"value\": \"1\"\n        }\n      ],\n      \"sessionStorage\": [\n        {\n          \"name\": \"lastVisit\",\n          \"value\": \"visit 1\"\n        }\n      ]\n    }\n  ]\n}",
   "after": "/img/shots/app_storage-1-after.jpg"
  },
  "app_dialogs:tap testid=oneButtonBtn": {
@@ -623,7 +623,7 @@
   "command": "mobium scroll-to \"label=Card 8\" --direction right",
   "verbatim": true,
   "exit": 0,
-  "output": "label=Card 8 is on screen after 7 scrolls right — @e5 Card 8 (button)",
+  "output": "label=Card 8 is on screen after 9 scrolls right — @e4 Card 8 (button)",
   "caption": "`mobium scroll-to \"label=Card 8\" --direction right` on MobiumApp's Pager Demo, Android 15 emulator: from Card 1 to where Card 8 is in the pager's view and can be tapped — it stops as soon as it is, so here only Card 8's left edge shows, at the right",
   "after": "/img/shots/app_scroll_to-1-after.jpg"
  },
@@ -653,7 +653,7 @@
   "command": "mobium download",
   "verbatim": true,
   "exit": 0,
-  "output": "the Download folder holds 1 file\n  mobium-report.txt                                44 bytes  2026-09-29 03:41"
+  "output": "the Download folder holds 2 files\n  hello-mobium.txt                                 13 bytes  2026-09-30 03:02\n  mobium-report.txt                                44 bytes  2026-11-30 20:43"
  },
  "app_press[2]": {
   "tool": "app_press",
@@ -693,7 +693,7 @@
   "command": "mobium fill label=Volume 0.3",
   "verbatim": true,
   "exit": 0,
-  "output": "moved label=Volume to position 0.3 — it reads \"3.0\", was \"5.0\""
+  "output": "moved label=Volume to position 0.3 — it reads \"3.0\", was \"5.0\", in the seek bar's own steps — Android does not report their maximum, so this is not a percentage or the app's number; the app's own screen says what it holds"
  },
  "app_launch[1]": {
   "tool": "app_launch",
@@ -709,7 +709,7 @@
   "command": "mobium tap testid=busyRowB",
   "verbatim": true,
   "exit": 0,
-  "output": "tapped testid=busyRowB at (540, 1095)\ngray box: waited 307 ms for the app to go idle (busy: quiet)",
+  "output": "tapped testid=busyRowB at (540, 1722)\ngray box: waited 1017 ms for the app to go idle (busy: quiet)",
   "caption": "`mobium tap testid=busyRowB` on MobiumApp's Busy Demo, Android 15 emulator, launched with `--gray-box`: the tap waited for the quiet refresh to finish, and Row B is the new generation's",
   "after": "/img/shots/app_tap-3-after.jpg"
  },
@@ -737,7 +737,7 @@
   "command": "mobium audio stop -o heard.wav --expect 440",
   "verbatim": true,
   "exit": 0,
-  "output": "saved …/heard.wav: 3.746s of audio: 0.0–0.5s silence, 0.5–0.6s sound, no one pitch (-46 dBFS), 0.6–2.6s 440 Hz (-42 dBFS), 2.6–3.7s silence — at media volume 5 of 15"
+  "output": "saved …/heard.wav: 3.558s of audio: 0.0–0.3s silence, 0.3–0.4s sound, no one pitch (-43 dBFS), 0.4–2.4s 440 Hz (-30 dBFS), 2.4–3.6s silence — at media volume 8 of 15"
  },
  "app_alert[2]": {
   "tool": "app_alert",
@@ -755,7 +755,7 @@
   "command": "mobium assistant \"Open Clock\" --app com.google.android.deskclock",
   "verbatim": true,
   "exit": 0,
-  "output": "asked Google Assistant (typed, not spoken): \"Open Clock\"\nit showed no text a screen read can see\nin front: com.google.android.deskclock\ncom.google.android.deskclock came forward",
+  "output": "asked Google Assistant (typed, not spoken): \"Open Clock\"\nit showed: Unlock more Assistant features | GET STARTED\nin front: com.google.android.deskclock (the assistant's panel closed)\ncom.google.android.deskclock did not come forward: the assistant did not hand the request to it",
   "after": "/img/shots/app_assistant-0-after.jpg"
  },
  "app_speech[2]": {
