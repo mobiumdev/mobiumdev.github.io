@@ -786,7 +786,7 @@
     ]
   },
   "intro": {
-    "install": "git clone https://github.com/mobiumdev/mobium.git\ndotnet add reference mobium/clients/dotnet/Mobium/Mobium.csproj",
+    "install": "git clone https://github.com/mobiumdev/mobium.git\ngit -C mobium checkout \"$(git -C mobium describe --tags --abbrev=0 --match 'v*' --exclude '*-rc*')\"\ndotnet add reference mobium/clients/dotnet/Mobium/Mobium.csproj",
     "code": "using var device = Device.Builder().Platform(\"android\").App(\"com.android.settings\").Start();\nforeach (var el in device.Map()) Console.WriteLine($\"{el.Ref} {el.Label}\");",
     "note": "`device` below is a `Mobium.Device` from `Device.Builder()...Start()` or `Device.Connect()`."
   }

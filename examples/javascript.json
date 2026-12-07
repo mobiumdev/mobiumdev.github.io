@@ -612,7 +612,7 @@
     ]
   },
   "intro": {
-    "install": "git clone https://github.com/mobiumdev/mobium.git\nnpm install ./mobium/clients/javascript",
+    "install": "npm install mobium",
     "code": "import { start } from 'mobium'\n\nconst device = await start({ platform: 'android', app: 'com.android.settings' })\nfor (const el of await device.map()) console.log(el.ref, el.label)\nawait device.quit()",
     "note": "`device` below is what `start()` or `connect()` resolved to: a `Device`. Every method returns a promise."
   }

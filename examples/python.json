@@ -668,7 +668,7 @@
     ]
   },
   "intro": {
-    "install": "pip install \"mobium @ git+https://github.com/mobiumdev/mobium.git#subdirectory=clients/python\"",
+    "install": "pip install mobium",
     "code": "from mobium import start\n\nwith start(platform=\"android\", app=\"com.android.settings\") as device:\n    for el in device.map():\n        print(el.ref, el.label)",
     "note": "`device` below is what `start()` or `connect()` returned: a `mobium.Device`."
   }
