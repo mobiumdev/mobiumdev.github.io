@@ -828,7 +828,7 @@
     ]
   },
   "intro": {
-    "install": "git clone https://github.com/mobiumdev/mobium.git\ncd mobium/clients/java && ./mvnw -q install -DskipTests",
+    "install": "git clone https://github.com/mobiumdev/mobium.git\ngit -C mobium checkout \"$(git -C mobium describe --tags --abbrev=0 --match 'v*' --exclude '*-rc*')\"\ncd mobium/clients/java && ./mvnw -q install -DskipTests",
     "code": "try (Mobium device = Mobium.builder().platform(\"android\").app(\"com.android.settings\").start()) {\n    for (Element el : device.map()) System.out.println(el.ref() + \" \" + el.label());\n}",
     "note": "`device` below is a `dev.mobium.Mobium` from `Mobium.builder()...start()` or `Mobium.connect()`."
   }

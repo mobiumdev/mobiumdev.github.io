@@ -100,12 +100,12 @@ all seven.
 | --- | --- | --- |
 | **macOS** | Yes | Yes — needs Xcode |
 | **Linux** | Yes | No — iOS needs Xcode, which runs only on macOS |
-| **Windows** | Not yet | No |
+| **Windows** | Built, not yet declared supported | No |
 
 Verified on devices, not only compiled: a Pixel 7 emulator on Android 15 and
 17, a Pixel 8 Pro on Android 17, an iPhone 17 Pro simulator on iOS 26.5 and an
 iPhone 18 Pro simulator on iOS 27.0, and an iPhone 15 Plus on iOS 26.6.2 and,
-since its update, iOS 27.0.1.
+since its updates, iOS 27.0.1 and 27.2.1.
 
 Beyond phones, from the same binary:
 
@@ -116,11 +116,12 @@ Beyond phones, from the same binary:
 | **Cars** | the Android Automotive 15 emulator, through the UiAutomator2 backend: the system bars and the app between them, its dialogs and the car's permission prompt, acting for user 10, the driver, as the car's apps do; not yet a real car, the instrument cluster, Android Auto, or CarPlay, which Xcode 27.1's simulator does not offer | [automotive.sh](https://github.com/mobiumdev/mobium/blob/main/docs/checks/automotive.sh) |
 | **Meta Quest** | the 2D app panels on the Meta Spatial Simulator, Meta's Horizon OS emulator; not yet a real headset, or immersive apps | [HORIZON-OS](https://github.com/mobiumdev/mobium/blob/main/docs/HORIZON-OS.md) |
 
-Windows is not declared supported yet: an Android emulator and a phone have
-been driven from a Windows laptop through the CLI, MCP and all five clients,
-the checks a person at the machine runs passed on the v0.1.0-rc1 prerelease,
-and the `windows/arm64` build drove a device from Windows on ARM. Left is a
-full sweep of the device checks on an emulator; the state of it is in
+Windows is not declared supported yet, though v0.1.0 ships Windows binaries:
+an Android emulator and a phone have been driven from a Windows laptop
+through the CLI, MCP and all five clients, the checks a person at the
+machine runs have passed there, and every Android check ran from Windows on
+ARM. Left is a full sweep of the device checks on an emulator that Windows
+hosts; the state of it is in
 [WINDOWS](https://github.com/mobiumdev/mobium/blob/main/docs/WINDOWS.md).
 
 ## Next
