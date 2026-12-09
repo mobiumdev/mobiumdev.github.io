@@ -121,6 +121,7 @@ PLAN = [
          setup=["terminate org.wikipedia", "locale org.wikipedia ja-JP"], after=True,
          restore=["locale org.wikipedia ''", "terminate org.wikipedia"]),
     dict(tool="app_screenshot", i=0, setup=settings_root(), shot_from="screen.png"),
+    dict(tool="app_screenshot", i=1, setup=settings_root(), shot_from="look.png"),
     dict(tool="app_clipboard", i=0, setup=settings_root(), after=True, pause=0.5),
     dict(tool="app_clipboard", i=1),
     dict(tool="app_location", i=0, setup=[f"grant {APP} location"] + app_screen("Location Demo"), after=True,

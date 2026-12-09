@@ -818,5 +818,14 @@
   "exit": 0,
   "output": "testid=termsCheck is now unchecked",
   "after": "/img/shots/app_set-unset-testid-termscheck-after.jpg"
+ },
+ "app_screenshot[1]": {
+  "tool": "app_screenshot",
+  "index": 1,
+  "command": "mobium screenshot --half -o look.png",
+  "verbatim": true,
+  "exit": 0,
+  "output": "saved …/look.png (78725 bytes)\nhalf size: this image is 540x1200 of the screen's 1080x2400 pixels. A tap's or another gesture's x and y are screen pixels, twice this image's. The whole size is size full, or a CLI screenshot without --half",
+  "after": "/img/shots/app_screenshot-1-after.jpg"
  }
 }

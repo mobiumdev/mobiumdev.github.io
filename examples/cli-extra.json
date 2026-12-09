@@ -86,5 +86,27 @@
       "image": "/img/guides/test-runner-report.jpg",
       "caption": "The HTML report of a run with a failure — from [the test runner guide](/guides/test-runner#3-a-failure-and-what-it-leaves)"
     }
+  ],
+  "skill": [
+    {
+      "title": "Write the mobile-check skill into this project, where Claude Code finds it",
+      "cli": "mobium skill install"
+    }
+  ],
+  "skill install": [
+    {
+      "title": "Write the skill into this project",
+      "cli": "mobium skill install"
+    },
+    {
+      "title": "Write it for every project of this user",
+      "cli": "mobium skill install --user"
+    }
+  ],
+  "skill show": [
+    {
+      "title": "Print the skill this binary carries",
+      "cli": "mobium skill show"
+    }
   ]
 }

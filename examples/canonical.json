@@ -659,6 +659,14 @@
       "args": {
         "path": "screen.png"
       }
+    },
+    {
+      "title": "Save a half-size screenshot for a model to read",
+      "cli": "mobium screenshot --half -o look.png",
+      "args": {
+        "path": "look.png",
+        "size": "half"
+      }
     }
   ],
   "app_scroll_to": [
