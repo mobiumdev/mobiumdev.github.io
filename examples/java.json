@@ -326,6 +326,9 @@
     "app_screenshot": [
       {
         "code": "byte[] png = device.screenshot(Path.of(\"screen.png\"));"
+      },
+      {
+        "code": "byte[] png = device.screenshot(Path.of(\"look.png\"), \"half\");\n// Half the width and height: double a point read off it before tapping."
       }
     ],
     "app_scroll_to": [

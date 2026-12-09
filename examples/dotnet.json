@@ -326,6 +326,9 @@
     "app_screenshot": [
       {
         "code": "device.Screenshot(\"screen.png\");"
+      },
+      {
+        "code": "device.Screenshot(\"look.png\", \"half\");\n// Half the width and height: double a point read off it before tapping."
       }
     ],
     "app_scroll_to": [

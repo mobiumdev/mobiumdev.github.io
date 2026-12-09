@@ -326,6 +326,9 @@
     "app_screenshot": [
       {
         "code": "await device.screenshot('screen.png')"
+      },
+      {
+        "code": "await device.screenshot('look.png', { size: 'half' })\n// Half the width and height: double a point read off it before tapping."
       }
     ],
     "app_scroll_to": [

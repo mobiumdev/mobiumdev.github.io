@@ -326,6 +326,9 @@
     "app_screenshot": [
       {
         "code": "// With a path the file is written, and the PNG comes back too.\npng, err := dev.Screenshot(ctx, \"screen.png\")\nif err != nil {\n\treturn err\n}\nfmt.Println(len(png), \"bytes\")"
+      },
+      {
+        "code": "// Half the width and height: double a point read off it before tapping.\npng, err := dev.ScreenshotWith(ctx, mobium.ScreenshotOptions{Path: \"look.png\", Size: \"half\"})\nif err != nil {\n\treturn err\n}\nfmt.Println(len(png), \"bytes\")"
       }
     ],
     "app_scroll_to": [

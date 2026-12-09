@@ -326,6 +326,9 @@
     "app_screenshot": [
       {
         "code": "png = device.screenshot(\"screen.png\")\nprint(len(png), \"bytes\")"
+      },
+      {
+        "code": "png = device.screenshot(\"look.png\", size=\"half\")\n# Half the width and height: double a point read off it before tapping."
       }
     ],
     "app_scroll_to": [

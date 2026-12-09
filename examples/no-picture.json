@@ -33,5 +33,8 @@
   "time": "it reads the device's clock, and nothing on the screen changes.",
   "trace": "what it keeps is a zip in Vibium's record format, which opens in Vibium's player at player.vibium.dev: every step, and the screen after each with the map drawn over it.",
   "uninstall": "it removes an app, which shows nowhere on the screen in front.",
-  "verdict": "it judges a recording, not a device, and needs no screen at all."
+  "verdict": "it judges a recording, not a device, and needs no screen at all.",
+  "skill": "it writes or prints a file for an agent; no device is involved.",
+  "skill-install": "it writes a file for an agent; no device is involved.",
+  "skill-show": "it prints a file for an agent; no device is involved."
 }
