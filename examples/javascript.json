@@ -417,6 +417,14 @@
         "code": "const zone = await device.timezone('Asia/Tokyo')"
       }
     ],
+    "app_toasts": [
+      {
+        "code": "for (const toast of await device.toasts()) console.log(toast.package, toast.text)"
+      },
+      {
+        "code": "const toast = await device.waitForToast('Saved', { app: 'dev.mobium.mobiumapp', timeoutMs: 10000 })"
+      }
+    ],
     "app_trace": [
       {
         "code": "await device.traceStart({ name: 'sign in' })"

@@ -833,6 +833,22 @@
       }
     }
   ],
+  "app_toasts": [
+    {
+      "title": "Read the toasts up now",
+      "cli": "mobium toasts",
+      "args": {}
+    },
+    {
+      "title": "Wait for an app's toast, straight after the action that raises it",
+      "cli": "mobium toasts --app dev.mobium.mobiumapp --text \"Saved\" --timeout 10s",
+      "args": {
+        "app": "dev.mobium.mobiumapp",
+        "text": "Saved",
+        "timeout_ms": 10000
+      }
+    }
+  ],
   "app_trace": [
     {
       "title": "Start tracing the session",

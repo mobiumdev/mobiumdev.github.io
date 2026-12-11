@@ -417,6 +417,14 @@
         "code": "String zone = device.timezone(\"Asia/Tokyo\");   // read back"
       }
     ],
+    "app_toasts": [
+      {
+        "code": "for (Map<String, Object> toast : device.toasts()) {\n    System.out.println(toast.get(\"package\") + \" \" + toast.get(\"text\"));\n}"
+      },
+      {
+        "code": "Map<String, Object> toast = device.waitForToast(\"Saved\", \"dev.mobium.mobiumapp\", Duration.ofSeconds(10));"
+      }
+    ],
     "app_trace": [
       {
         "code": "device.traceStart(\"sign in\");"
