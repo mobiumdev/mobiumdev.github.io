@@ -827,5 +827,23 @@
   "exit": 0,
   "output": "saved …/look.png (78725 bytes)\nhalf size: this image is 540x1200 of the screen's 1080x2400 pixels. A tap's or another gesture's x and y are screen pixels, twice this image's. The whole size is size full, or a CLI screenshot without --half",
   "after": "/img/shots/app_screenshot-1-after.jpg"
+ },
+ "app_toasts[0]": {
+  "tool": "app_toasts",
+  "index": 0,
+  "command": "mobium toasts",
+  "verbatim": true,
+  "exit": 0,
+  "output": "dev.mobium.mobiumapp — Saved",
+  "caption": "`mobium toasts` on an Android 15 emulator, straight after `mobium hook raiseToast Saved` on MobiumApp launched with `--gray-box`: the system toast is the one at the bottom; the dark one at the top the app draws itself, and `mobium text` reads that one",
+  "after": "/img/shots/app_toasts-0-after.jpg"
+ },
+ "app_toasts[1]": {
+  "tool": "app_toasts",
+  "index": 1,
+  "command": "mobium toasts --app dev.mobium.mobiumapp --text \"Saved\" --timeout 10s",
+  "verbatim": true,
+  "exit": 0,
+  "output": "dev.mobium.mobiumapp — Saved"
  }
 }

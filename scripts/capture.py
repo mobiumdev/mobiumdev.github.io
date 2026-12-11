@@ -104,6 +104,18 @@ PLAN = [
          restore=["accessibility bold_text off"]),
     dict(tool="app_notifications", i=0, setup=cleared_shade()),
     dict(tool="app_notifications", i=1, after=True, restore=["notifications --shade close"]),
+    # A system toast is gone in 2 to 3.5 seconds, so each run raises one with
+    # MobiumApp's raiseToast hook right before it; the short pause catches
+    # the toast still up in the picture.
+    dict(tool="app_toasts", i=0,
+         setup=[f"terminate {APP}", f"launch --gray-box {APP}", "hook raiseToast Saved"],
+         after=True, pause=0.2, restore=[f"terminate {APP}"],
+         caption="`mobium toasts` on an Android 15 emulator, straight after `mobium hook raiseToast Saved` on "
+                 "MobiumApp launched with `--gray-box`: the system toast is the one at the bottom; the dark one "
+                 "at the top the app draws itself, and `mobium text` reads that one"),
+    dict(tool="app_toasts", i=1,
+         setup=[f"terminate {APP}", f"launch --gray-box {APP}", "hook raiseToast Saved"],
+         restore=[f"terminate {APP}"]),
     dict(tool="app_set", i=0, setup=app_screen("Form Demo"), before=True, after=True),
     dict(tool="app_wait_for", i=2, setup=app_screen("Form Demo") + ["set testid=termsCheck"]),
     dict(tool="app_fill", i=None, cmd="fill testid=username mobium", setup=app_screen("Login Demo"), after=True),
