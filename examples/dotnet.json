@@ -417,6 +417,14 @@
         "code": "string zone = device.Timezone(\"Asia/Tokyo\");"
       }
     ],
+    "app_toasts": [
+      {
+        "code": "foreach (var toast in device.Toasts())\n    Console.WriteLine($\"{toast[\"package\"]} {toast[\"text\"]}\");"
+      },
+      {
+        "code": "var toast = device.WaitForToast(\"Saved\", \"dev.mobium.mobiumapp\", TimeSpan.FromSeconds(10));"
+      }
+    ],
     "app_trace": [
       {
         "code": "device.TraceStart(\"sign in\");"

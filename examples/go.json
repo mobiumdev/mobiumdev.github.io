@@ -417,6 +417,14 @@
         "code": "if err := dev.SetTimezone(ctx, \"Asia/Tokyo\"); err != nil {\n\treturn err\n}"
       }
     ],
+    "app_toasts": [
+      {
+        "code": "// \"\" reads every app's toasts; a real phone needs a package.\ntoasts, err := dev.Toasts(ctx, \"\")\nif err != nil {\n\treturn err\n}\nfor _, t := range toasts {\n\tfmt.Println(t.Package, t.Text)\n}"
+      },
+      {
+        "code": "toast, err := dev.WaitForToast(ctx, \"Saved\", \"dev.mobium.mobiumapp\", 10*time.Second)\nif err != nil {\n\treturn err\n}\nfmt.Println(toast.Text)"
+      }
+    ],
     "app_trace": [
       {
         "code": "if _, err := dev.TraceStart(ctx, &mobium.TraceOptions{Name: \"sign in\"}); err != nil {\n\treturn err\n}"

@@ -417,6 +417,14 @@
         "code": "device.timezone(\"Asia/Tokyo\")"
       }
     ],
+    "app_toasts": [
+      {
+        "code": "for toast in device.toasts():\n    print(toast[\"package\"], toast[\"text\"])"
+      },
+      {
+        "code": "toast = device.wait_for_toast(\"Saved\", app=\"dev.mobium.mobiumapp\", timeout_ms=10000)"
+      }
+    ],
     "app_trace": [
       {
         "code": "device.trace_start(name=\"sign in\")"

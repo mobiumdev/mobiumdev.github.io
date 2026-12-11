@@ -36,5 +36,6 @@
   "verdict": "it judges a recording, not a device, and needs no screen at all.",
   "skill": "it writes or prints a file for an agent; no device is involved.",
   "skill-install": "it writes a file for an agent; no device is involved.",
-  "skill-show": "it prints a file for an agent; no device is involved."
+  "skill-show": "it prints a file for an agent; no device is involved.",
+  "toasts": "it reads Android's system toasts, and nothing on the screen changes."
 }
