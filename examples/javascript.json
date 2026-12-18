@@ -169,6 +169,14 @@
         "code": "await device.grant('com.example.shop', 'camera', 'location')"
       }
     ],
+    "app_hover": [
+      {
+        "code": "await device.hover('text=Help')"
+      },
+      {
+        "code": "await device.hover({ x: 540, y: 1200 })"
+      }
+    ],
     "app_install": [
       {
         "code": "const installed = await device.install('./build/app-debug.apk')\nconsole.log(installed) // the absolute path"

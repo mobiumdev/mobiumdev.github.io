@@ -169,6 +169,14 @@
         "code": "if err := dev.Grant(ctx, \"com.example.shop\", \"camera\", \"location\"); err != nil {\n\treturn err\n}"
       }
     ],
+    "app_hover": [
+      {
+        "code": "if err := dev.Hover(ctx, \"text=Help\"); err != nil {\n\treturn err\n}"
+      },
+      {
+        "code": "if err := dev.HoverPoint(ctx, 540, 1200); err != nil {\n\treturn err\n}"
+      }
+    ],
     "app_install": [
       {
         "code": "path, err := dev.Install(ctx, \"./build/app-debug.apk\")\nif err != nil {\n\treturn err\n}\nfmt.Println(\"installed\", path)"
