@@ -41,7 +41,7 @@ its caption.
 
 ## Building it
 
-Needs Node 20+, Python 3.10+, Go, and a checkout of `mobiumdev/mobium`.
+Needs Node 20.19+, Python 3.10+, Go, and a checkout of `mobiumdev/mobium`.
 
 ```sh
 npm ci
