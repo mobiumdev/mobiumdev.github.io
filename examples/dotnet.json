@@ -169,6 +169,14 @@
         "code": "device.Grant(\"com.example.shop\", \"camera\", \"location\");"
       }
     ],
+    "app_hover": [
+      {
+        "code": "device.Hover(\"text=Help\");"
+      },
+      {
+        "code": "device.Hover(540, 1200);"
+      }
+    ],
     "app_install": [
       {
         "code": "string id = device.Install(\"./build/app-debug.apk\");"

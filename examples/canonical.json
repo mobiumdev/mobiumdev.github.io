@@ -340,6 +340,23 @@
       }
     }
   ],
+  "app_hover": [
+    {
+      "title": "Rest the pointer on an element in a desktop app; a phone refuses",
+      "cli": "mobium hover \"text=Help\"",
+      "args": {
+        "target": "text=Help"
+      }
+    },
+    {
+      "title": "Rest it on a point, in device pixels",
+      "cli": "mobium hover 540 1200",
+      "args": {
+        "x": 540,
+        "y": 1200
+      }
+    }
+  ],
   "app_install": [
     {
       "title": "Install an app from a file",

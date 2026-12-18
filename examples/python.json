@@ -169,6 +169,14 @@
         "code": "device.grant(\"com.example.shop\", \"camera\", \"location\")"
       }
     ],
+    "app_hover": [
+      {
+        "code": "device.hover(\"text=Help\")"
+      },
+      {
+        "code": "device.hover(x=540, y=1200)"
+      }
+    ],
     "app_install": [
       {
         "code": "installed = device.install(\"./build/app-debug.apk\")\nprint(installed)"

@@ -169,6 +169,14 @@
         "code": "device.grant(\"com.example.shop\", \"camera\", \"location\");"
       }
     ],
+    "app_hover": [
+      {
+        "code": "device.hover(\"text=Help\");"
+      },
+      {
+        "code": "device.hover(540, 1200);"
+      }
+    ],
     "app_install": [
       {
         "code": "String installed = device.install(Path.of(\"./build/app-debug.apk\"));   // the absolute path"
