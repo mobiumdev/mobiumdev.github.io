@@ -11,7 +11,7 @@ const config = {
     v4: true,
   },
 
-  url: 'https://mobiumdev.github.io',
+  url: 'https://mobium.dev',
   baseUrl: '/',
   organizationName: 'mobiumdev',
   projectName: 'mobiumdev.github.io',
