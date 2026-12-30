@@ -1,7 +1,7 @@
 # mobiumdev.github.io
 
 The documentation site for [Mobium](https://github.com/mobiumdev/mobium),
-published at **https://mobiumdev.github.io/**. Built with
+published at **https://mobium.dev/**. Built with
 [Docusaurus](https://docusaurus.io/).
 
 ## What is written here, and what is generated
