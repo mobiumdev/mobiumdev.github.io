@@ -96,6 +96,7 @@ const config = {
               {label: 'Introduction', to: '/'},
               {label: 'Quick start', to: '/quickstart'},
               {label: 'Reference', to: '/reference'},
+              {label: 'About Mobium', href: 'https://mobium.ai'},
             ],
           },
           {
